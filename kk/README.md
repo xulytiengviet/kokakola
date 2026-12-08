@@ -1,4 +1,6 @@
-# KokaKola (KK) v0.1 — CVNSS4.0 native front-end preview
+# KokaKola (KK) — CVNSS4.0 native front-end preview
+
+**v0.2 Vietnamese AI / LLM Core:** [data pipeline, typed native kernels, and training smoke test](ai/README.md). The v0.1 compiler foundation below is retained.
 
 KK is an opt-in surface language of Koka, implemented in Haskell. It is not a new type system, a new runtime, or a Rust clone. Upstream baseline: `a73c1c107e6371bcc7afa1167e0c50a75bc1df40` (Koka development version 3.3.0). Apache-2.0; retain upstream notices.
 
