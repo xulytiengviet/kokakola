@@ -10,6 +10,8 @@
 
 # Koka: a Functional Language with Effects
 
+**KokaKola (KK) v0.1 preview:** [CVNSS4.0 native front-end, examples, and safety boundaries](kk/README.md). The upstream Koka compiler and license are retained.
+
 _Koka v3 is a research language that is currently under development and not quite ready for production use_. 
 
 _Latest release_: v3.2.9, 2026-09-17

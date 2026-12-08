@@ -1,0 +1,7 @@
+{
+  "exclude-target": {
+    "wasm": [
+      "parallel.kk"
+    ]
+  }
+}
