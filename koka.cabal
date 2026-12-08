@@ -106,6 +106,7 @@ library
       Syntax.GenDoc
       Syntax.Highlight
       Syntax.Layout
+      Syntax.KK
       Syntax.Lexeme
       Syntax.Lexer
       Syntax.Parse

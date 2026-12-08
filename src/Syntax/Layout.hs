@@ -21,6 +21,7 @@ import Common.Range hiding (after)
 import Lib.Trace
 import Syntax.Lexeme
 import Syntax.Lexer
+import Syntax.KK (kkMode, kkLexemes)
 import Common.Name  ( Name, nameLocal, nameStem )
 import Common.File  ( startsWith, seqList, isLiteralDoc )
 
@@ -29,7 +30,9 @@ lexSource :: Bool -> Bool -> ([Lexeme]-> [Lexeme]) -> Int -> Source -> [Lexeme]
 lexSource allowAt semiInsert preprocess line source
   = let rawinput = sourceBString source
         input    = if isLiteralDoc (sourceName source) then extractLiterate rawinput else rawinput
-        lexemes  = preprocess $ layout allowAt semiInsert $ lexing source line input
+        raw      = lexing source line input
+        tokens   = if kkMode source then kkLexemes raw else raw
+        lexemes  = preprocess $ layout allowAt semiInsert tokens
     in seq lexemes lexemes
 
 -- | @layout allowAtIds semiInsert lexs@ does layout processing on a list of lexemes @lexs@.
